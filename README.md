@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# YG SoftX – Engineering the Future of Digital Intelligence
 
-## Getting Started
+YG SoftX is a premium, futuristic, and high-performance website for an IT & Software Development company. It is designed to feel like a next-generation AI company—sleek, intelligent, powerful, and world-class.
 
-First, run the development server:
+## 🚀 Tech Stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Framework:** [Next.js 15 (App Router)](https://nextjs.org/)
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)
+- **Icons:** [Lucide React](https://lucide.dev/)
+- **Deployment:** Optimized for Vercel
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Key Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Futuristic UI/UX:** Dark theme with glassmorphism, neon accents, and smooth micro-interactions.
+- **Dynamic Portfolio:** Interactive project cards with hover effects.
+- **AI Chatbot Demo:** Interactive mock AI chat experience.
+- **Performance Optimized:** Clean component structure, efficient asset loading, and high-performance animations.
+- **Responsive Design:** Fully optimized for mobile, tablet, and desktop viewports.
+- **Scroll-Based Animations:** Engaging transitions as you navigate the site.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📂 Project Structure
 
-## Learn More
+- `src/app`: Next.js App Router pages and API routes.
+- `src/components`:
+  - `layout`: Global components like Navbar and Footer.
+  - `sections`: Hero, Services, Portfolio, etc.
+  - `ui`: Reusable UI components (Buttons, Cards).
+- `src/lib`: Utility functions.
+- `src/styles`: Global CSS and Tailwind configuration.
 
-To learn more about Next.js, take a look at the following resources:
+## 🛠 Getting Started
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2. Run the development server:
+   ```bash
+   npm run dev
+   ```
 
-## Deploy on Vercel
+3. Build for production:
+   ```bash
+   npm run build
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📄 License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is proprietary for YG SoftX.
